@@ -1,0 +1,142 @@
+{
+  "createdAt": "2026-05-30T11:31:15.506517+00:00",
+  "model": "location-policy",
+  "artifact": "scrapers/js/models/location-policy.ftz",
+  "train": "model-training/build/location-policy/train.txt",
+  "valid": "model-training/build/location-policy/valid.txt",
+  "training": {
+    "loss": "ova",
+    "epoch": 40,
+    "lr": 0.35,
+    "wordNgrams": 2,
+    "dim": 64,
+    "minCount": 1,
+    "threshold": 0.5
+  },
+  "metricsBeforeQuantize": {
+    "threshold": 0.5,
+    "total": 204,
+    "exact_match_accuracy": 0.8921568627450981,
+    "labels": {
+      "allow_cantho": {
+        "tp": 19,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "f1": 0.9500000000000001
+      },
+      "allow_global": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.782608695652174,
+        "f1": 0.878048780487805
+      },
+      "allow_hcm": {
+        "tp": 33,
+        "fp": 1,
+        "fn": 5,
+        "precision": 0.9705882352941176,
+        "recall": 0.868421052631579,
+        "f1": 0.9166666666666667
+      },
+      "allow_remote": {
+        "tp": 35,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.9459459459459459,
+        "f1": 0.9722222222222222
+      },
+      "deny_remote": {
+        "tp": 10,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.8333333333333334,
+        "recall": 0.7692307692307693,
+        "f1": 0.8
+      },
+      "other_only": {
+        "tp": 87,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9886363636363636,
+        "recall": 0.9775280898876404,
+        "f1": 0.983050847457627
+      },
+      "unknown_location": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      }
+    }
+  },
+  "metrics": {
+    "threshold": 0.5,
+    "total": 204,
+    "exact_match_accuracy": 0.9068627450980392,
+    "labels": {
+      "allow_cantho": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "allow_global": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.782608695652174,
+        "f1": 0.878048780487805
+      },
+      "allow_hcm": {
+        "tp": 34,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.9714285714285714,
+        "recall": 0.8947368421052632,
+        "f1": 0.9315068493150684
+      },
+      "allow_remote": {
+        "tp": 36,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.972972972972973,
+        "recall": 0.972972972972973,
+        "f1": 0.972972972972973
+      },
+      "deny_remote": {
+        "tp": 11,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.8461538461538461,
+        "recall": 0.8461538461538461,
+        "f1": 0.8461538461538461
+      },
+      "other_only": {
+        "tp": 87,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9886363636363636,
+        "recall": 0.9775280898876404,
+        "f1": 0.983050847457627
+      },
+      "unknown_location": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      }
+    }
+  }
+}

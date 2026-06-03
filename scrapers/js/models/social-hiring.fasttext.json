@@ -1,0 +1,98 @@
+{
+  "createdAt": "2026-05-30T10:47:04.238341+00:00",
+  "dataset": {
+    "total_samples": 94,
+    "label_counts": {
+      "hiring": 45,
+      "non_hiring": 49
+    },
+    "source_counts": {
+      "seed": 30,
+      "manual": 36,
+      "web_pattern": 14,
+      "facebook_false_negative_2026_05_28": 14
+    }
+  },
+  "train": {
+    "total_samples": 75,
+    "label_counts": {
+      "non_hiring": 39,
+      "hiring": 36
+    },
+    "source_counts": {
+      "seed": 22,
+      "manual": 30,
+      "facebook_false_negative_2026_05_28": 12,
+      "web_pattern": 11
+    }
+  },
+  "valid": {
+    "total_samples": 19,
+    "label_counts": {
+      "non_hiring": 10,
+      "hiring": 9
+    },
+    "source_counts": {
+      "seed": 8,
+      "web_pattern": 3,
+      "manual": 6,
+      "facebook_false_negative_2026_05_28": 2
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9473684210526315,
+    "total": 19,
+    "hiring": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1": 0.9411764705882353
+    },
+    "non_hiring": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "f1": 0.9523809523809523
+    }
+  },
+  "hardExampleMetrics": {
+    "accuracy": 1.0,
+    "total": 14,
+    "hiring": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "non_hiring": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "artifacts": {
+    "ftz": "scrapers/js/models/social-hiring.ftz",
+    "train": "model-training/build/social-hiring/train.txt",
+    "valid": "model-training/build/social-hiring/valid.txt"
+  },
+  "training": {
+    "seed": 42,
+    "validRatio": 0.2,
+    "epoch": 50,
+    "lr": 0.7,
+    "wordNgrams": 2,
+    "dim": 96,
+    "minn": 2,
+    "maxn": 5,
+    "loss": "ova"
+  }
+}

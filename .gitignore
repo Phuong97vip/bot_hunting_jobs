@@ -1,0 +1,67 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.secrets
+.cookies/
+
+# Logs
+logs/
+*.log
+
+# Temp & Cache
+.tmp/
+.cache/
+**/__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python trainer
+model-training/*
+!model-training/README.md
+!model-training/requirements.txt
+!model-training/data/
+!model-training/data/*.json
+!model-training/data/*.jsonl
+!model-training/scripts/
+!model-training/scripts/*.py
+model-training/.venv/
+model-training/build/
+model-training/scripts/__pycache__/
+python-model-trainer/.venv/
+python-model-trainer/build/
+python-model-trainer/artifacts/
+python-model-trainer/src/*.egg-info/
+python-model-trainer/src/**/__pycache__/
+
+# Playwright
+playwright-report/
+test-results/
+screenshots/
+tools/cookies-normalizer.js
+
+# Resumes and generated PDFs
+*.pdf
+scratch/
+
+# Go Platform
+scrapers/go/bin/
+scrapers/go/scraper
+go-version/server
+go-version/cmd/server/
+go-version/scraper
+go-version/resumes/*.pdf
+go-version/base-knowledge.json
+go-version/base-resume.json
